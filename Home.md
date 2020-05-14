@@ -12,6 +12,7 @@ Lots of prototypes created over the last week.
 * Plant growth
 * Plant fading
 * Camera follow
+* Picking up things from the plants
 
 New artwork generated this week
 * Player ability art

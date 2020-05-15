@@ -4,6 +4,5 @@
 * Plant with leaves that can be picked to use elsewhere?
 * Plant that spawns leaf platforms
 * Puff plant that clears smog
-* Plant that makes leaves you can use as boat :)
 * Trampoline plant
 * Plant that gives health (or extra items)

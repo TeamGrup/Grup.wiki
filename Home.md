@@ -14,11 +14,12 @@ Lots of prototypes created over the last week.
 * Camera follow
 * Picking up things from the plants
 
-**19 May 2020**
-* All prototypes merge into single branch
-* Started merging into single project.
 New artwork generated this week
 * Player ability art
 * Pollutants started
 * Movement animation
 * Title screen background idea
+
+**19 May 2020**
+* All prototypes merge into single branch
+* Started merging into single project.

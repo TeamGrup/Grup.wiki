@@ -23,3 +23,7 @@ New artwork generated this week
 **19 May 2020**
 * All prototypes merge into single branch
 * Started merging into single project.
+
+**20 May 2020**
+* Everyone has created some basic levels
+* All projects successfully merged into a single project now for testing.

@@ -6,7 +6,7 @@
 * Trampoline plant
 * Plant that gives health (or extra items)
 
-#Pollutants in Game
+# Pollutants in Game
 * Ground
 ![Ground Pollutant](https://github.com/TeamGrup/Grup/blob/master/_project/grupGame/ground.png)
 * Air

@@ -8,5 +8,8 @@
 
 #Pollutants in Game
 * Ground
+![Ground Pollutant](https://github.com/TeamGrup/Grup/blob/master/_project/grupGame/ground.png)
 * Air
+![Air Pollutant](https://github.com/TeamGrup/Grup/blob/master/_project/grupGame/air.png)
 * Water
+![Water Pollutant](https://github.com/TeamGrup/Grup/blob/master/_project/grupGame/water1.png)

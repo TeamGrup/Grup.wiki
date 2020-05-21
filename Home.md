@@ -1,8 +1,13 @@
 Welcome to the Grup wiki!
 
 ***
-**7 May 2020**  
-Today we identified our plant types and showed off our first prototypes.  We created a plant growth prototype, a ladder prototype, and some movement prototypes.
+**20 May 2020**
+* Everyone has created some basic levels
+* All projects successfully merged into a single project now for testing.
+
+**19 May 2020**
+* All prototypes merge into single branch
+* Started merging into single project.
 
 **14 May 2020**  
 Lots of prototypes created over the last week.
@@ -20,10 +25,5 @@ New artwork generated this week
 * Movement animation
 * Title screen background idea
 
-**19 May 2020**
-* All prototypes merge into single branch
-* Started merging into single project.
-
-**20 May 2020**
-* Everyone has created some basic levels
-* All projects successfully merged into a single project now for testing.
+**7 May 2020**  
+Today we identified our plant types and showed off our first prototypes.  We created a plant growth prototype, a ladder prototype, and some movement prototypes.

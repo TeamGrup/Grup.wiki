@@ -5,3 +5,8 @@
 * Puff plant that clears smog
 * Trampoline plant
 * Plant that gives health (or extra items)
+
+#Pollutants in Game
+* Ground
+* Air
+* Water

@@ -4,6 +4,7 @@ Welcome to the Grup wiki!
 **20 May 2020**
 * Everyone has created some basic levels
 * All projects successfully merged into a single project now for testing.
+* Updated game object page with art work.
 
 **19 May 2020**
 * All prototypes merge into single branch

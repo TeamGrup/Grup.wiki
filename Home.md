@@ -1,7 +1,7 @@
 Welcome to the Grup wiki!
 
 ***
-** 26 May 2020**
+**26 May 2020**
 
 The 3-day weekend was no break for anyone.  Between all the different classes, everyone was busy. That being said
 we got our alpha-test levels complete.

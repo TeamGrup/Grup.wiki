@@ -1,6 +1,14 @@
 Welcome to the Grup wiki!
 
 ***
+** 26 May 2020**
+The 3-day weekend was no break for anyone.  Between all the different classes, everyone was busy. That being said
+we got our alpha-test levels complete.
+
+We also have a menu system implemented to navigate the game.
+
+We are still working out the issues with using the High Def Render Pipeline and WebGL.  They are incompatible, so for now we are creating executables.
+
 **20 May 2020**
 * Everyone has created some basic levels
 * All projects successfully merged into a single project now for testing.

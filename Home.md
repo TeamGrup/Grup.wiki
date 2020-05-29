@@ -1,6 +1,13 @@
 Welcome to the Grup wiki!
 
 ***
+**28 May 2020**
+Reviewing all our alpha-test notes, thank you to everyone who helped.
+We've taken the feedback on the movement and jumping to heart and modified that.
+We are getting ready to add more artwork instead of placeholders.
+
+Beta Test coming Tuesda, June 2nd!  Be ready!
+
 **26 May 2020**
 
 The 3-day weekend was no break for anyone.  Between all the different classes, everyone was busy. That being said

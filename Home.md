@@ -6,7 +6,7 @@ Reviewing all our alpha-test notes, thank you to everyone who helped.
 We've taken the feedback on the movement and jumping to heart and modified that.
 We are getting ready to add more artwork instead of placeholders.
 
-Beta Test coming Tuesda, June 2nd!  Be ready!
+Beta Test coming Tuesday, June 2nd!  Be ready!
 
 **26 May 2020**
 

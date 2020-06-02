@@ -1,7 +1,7 @@
 Welcome to the Grup wiki!
 
 ***
-** 2 June 2020 - Beta Test Time!**
+**2 June 2020 - Beta Test Time!**
 
 Massive work this last weekend by everyone to get the beta test ready.  We've added 3 more levels and revamped the previous 3.
 

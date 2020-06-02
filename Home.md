@@ -1,6 +1,22 @@
 Welcome to the Grup wiki!
 
 ***
+** 2 June 2020 - Beta Test Time!**
+
+Massive work this last weekend by everyone to get the beta test ready.  We've added 3 more levels and revamped the previous 3.
+
+* We heard your cries about Grup getting stuck and hanging on walls after jumping and now he doesn't...
+* You can now go back and forth between levels and not have to recollect pollutants
+* Credits added!
+* The start of Grup's cleaning magic effect has been added.
+* Jumping and falling animations have been added
+* New art for the vines and the platforms have been added.
+* New features for pollutant count (work in progress...)
+* Tool tip for initial interactions with object added.
+* Created Beta questionnaire.
+
+Please enjoy the beta test which will be found at https://teamgrup.github.io/Grup/
+
 **28 May 2020**
 
 Reviewing all our alpha-test notes, thank you to everyone who helped.

@@ -1,6 +1,21 @@
-Welcome to the Grup wiki!
+Welcome to the Grup development log!
 
 ***
+**8 June 2020 - Final Release Time**
+
+End of the quarter for UW Bothell and everyone is putting in time toward final projects and finals. Team Grup is no different.  We have been working hard fixing bugs, reviewing feedback from beta testing and tweaking settings where needed, and adding the final touches on Grup.
+
+Based on feedback:
+* We have altered the speed of the vine growth
+* Grup's magic shows you when you can interact with pollutants now to clean them.
+* Done some level cleanup to keep folks from accidently bouncing or falling out of the level and getting stuck
+* Increased the credits speed
+
+We have also added some background music and continue to refine the artwork for the levels.
+
+The Grup webpage is getting a facelift as well, getting updated with new information about the team, some media components, and more.  Keep an eye on it!
+
+
 **2 June 2020 - Beta Test Time!**
 
 Massive work this last weekend by everyone to get the beta test ready.  We've added 3 more levels and revamped the previous 3.

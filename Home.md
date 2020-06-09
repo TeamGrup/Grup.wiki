@@ -1,6 +1,16 @@
 Welcome to the Grup development log!
 
 ***
+**8 June 2020 - Final Release Time - Part 2**
+
+Team Grup was working late and continued to polish the game.
+
+* Small Bug fixes with the particle engine for Grup's magic.
+* Updated backgrounds to the levels
+* Website updates got the pre-release build
+
+The Pre-Release is pushed! 
+
 **8 June 2020 - Final Release Time**
 
 End of the quarter for UW Bothell and everyone is putting in time toward final projects and finals. Team Grup is no different.  We have been working hard fixing bugs, reviewing feedback from beta testing and tweaking settings where needed, and adding the final touches on Grup.

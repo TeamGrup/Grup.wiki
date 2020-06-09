@@ -1,7 +1,7 @@
 Welcome to the Grup development log!
 
 ***
-**8 June 2020 - Final Release Time - Part 2**
+**9 June 2020 - Final Release Time - Part 2**
 
 Team Grup was working late and continued to polish the game.
 

@@ -1,6 +1,13 @@
 Welcome to the Grup development log!
 
 ***
+**9 June 2020 - Final Release Time - Part 3**
+
+Two updates, one day!  Presentations of Grup went great tonight in our CSS 385 class.
+We pushed the Pre-Release today and updated the website - https://teamgrup.github.io/Grup/  (Please note, the Windows binary download is still the beta at this point.)
+
+We are working on our trailer for Grup, stay tuned, it will be posted on the media page on the site.
+
 **9 June 2020 - Final Release Time - Part 2**
 
 Team Grup was working late and continued to polish the game.

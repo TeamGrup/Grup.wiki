@@ -1,6 +1,16 @@
 Welcome to the Grup development log!
 
 ***
+**11 June 2020 - The Turn-In**
+
+Well, we did it.  We fixed the last of the bugs and we updated the website over the last two days and released the first version of our game!  We are very proud of this work! 
+
+Thank you to everyone who helped us test, gave feedback, and provided support this quarter!
+
+We hope you enjoy Grup.
+
+- Team Grup
+
 **9 June 2020 - Final Release Time - Part 3**
 
 Two updates, one day!  Presentations of Grup went great tonight in our CSS 385 class.
